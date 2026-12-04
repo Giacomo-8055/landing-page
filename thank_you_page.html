@@ -126,50 +126,17 @@
           <!-- Video Player -->
           <div class="bg-brand-navyDark rounded-2xl overflow-hidden shadow-floating border border-brand-navy/30 relative">
             
-            <div id="videoContainer" class="relative aspect-video bg-slate-900 group cursor-pointer overflow-hidden flex items-center justify-center" onclick="toggleVideoPlayback()">
-              <img 
-                src="simonetta.jpg" 
-                alt="Simonetta Giordano - Consulente Immobiliare" 
-                class="absolute inset-0 w-full h-full object-cover object-top opacity-70 group-hover:opacity-80 transition duration-300"
-                onerror="this.onerror=null; this.src='https://placehold.co/800x450/0A2540/ffffff?text=Messaggio+di+Simonetta+Giordano';"
-              />
-
-              <div class="absolute inset-0 bg-gradient-to-t from-brand-navyDark via-transparent to-black/40 pointer-events-none"></div>
-
-              <div class="absolute top-3 left-3 flex items-center gap-2 bg-black/60 backdrop-blur-md px-3 py-1 rounded-lg border border-white/20 text-white text-[11px] font-semibold">
-                <span class="w-2 h-2 rounded-full bg-brand-accent animate-pulse"></span>
-                <span>Il Metodo di Studio &bull; Simonetta Giordano</span>
-              </div>
-
-              <div class="absolute top-3 right-3 bg-black/60 backdrop-blur-md px-2.5 py-1 rounded text-white text-[10px] font-mono font-bold">
-                01:12
-              </div>
-
-              <div id="playButtonUI" class="relative z-10 w-16 h-16 sm:w-20 sm:h-20 rounded-full bg-brand-accent/90 group-hover:bg-brand-accent text-white flex items-center justify-center shadow-btn transform group-hover:scale-105 transition duration-200">
-                <svg class="w-8 h-8 ml-1" fill="currentColor" viewBox="0 0 24 24">
-                  <path d="M8 5v14l11-7z"/>
-                </svg>
-              </div>
-
-              <div class="absolute bottom-0 inset-x-0 h-1.5 bg-white/20">
-                <div id="videoProgress" class="h-full bg-brand-accent w-0 transition-all duration-300"></div>
-              </div>
-
-              <!-- Overlay Riproduzione con Script Allineato -->
-              <div id="videoPlayingOverlay" class="hidden absolute inset-0 bg-brand-navyDark/95 p-6 flex flex-col justify-between text-white z-20">
-                <div class="flex items-center justify-between border-b border-white/10 pb-2">
-                  <span class="text-xs font-bold text-slate-300">Cuore Umano, Rigore Operativo</span>
-                  <button type="button" onclick="event.stopPropagation(); toggleVideoPlayback();" class="text-slate-400 hover:text-white text-xs underline">Pausa</button>
-                </div>
-                <div class="text-xs sm:text-sm italic leading-relaxed text-slate-100 max-w-md mx-auto text-center font-serif">
-                  "Ciao! Quello che ti ho appena inviato non &egrave; una brochure pubblicitaria, ma lo standard tecnico che applichiamo nel nostro studio prima di accettare qualsiasi incarico. Che tu venda da solo o con un professionista, questi passaggi vanno fatti. Ma se stai affrontando un'eredit&agrave; o un cambio casa e vuoi che siamo noi a farci carico di carte e verifiche, prenota qui a fianco 15 minuti con il mio team per valutare insieme la fattibilit&agrave;."
-                </div>
-                <div class="text-center text-[11px] text-slate-400">
-                  Simonetta Giordano &bull; RE/MAX Domus Nova &bull; Catania e Provincia
-                </div>
-              </div>
-
-            </div>
+            <div class="relative aspect-video bg-slate-900">
+            <iframe
+              class="w-full h-full"
+              src="https://www.youtube-nocookie.com/embed/LR58HN-cx3A?rel=0&modestbranding=1"
+              title="Messaggio di Simonetta Giordano - Dossier Vendita Sicura"
+              frameborder="0"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+              referrerpolicy="strict-origin-when-cross-origin"
+              allowfullscreen
+            ></iframe>
+          </div>
 
             <div class="p-4 sm:p-5 bg-white border-t border-slate-100">
               <div class="flex items-center gap-3">
