@@ -117,7 +117,7 @@
         </p>
       </div>
 
-      <!-- GRID PRINCIPALE: Video + Scenari (6 Col) | Download + Calendario + WhatsApp (6 Col) -->
+      <!-- GRID PRINCIPALE: Video + WhatsApp + Scenari (6 Col) | Download + Calendario (6 Col) -->
       <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-start">
         
         <!-- COLONNA SINISTRA -->
@@ -127,16 +127,16 @@
           <div class="bg-brand-navyDark rounded-2xl overflow-hidden shadow-floating border border-brand-navy/30 relative">
             
             <div class="relative aspect-video bg-slate-900">
-            <iframe
-              class="w-full h-full"
-              src="https://www.youtube-nocookie.com/embed/LR58HN-cx3A?rel=0&modestbranding=1"
-              title="Messaggio di Simonetta Giordano - Dossier Vendita Sicura"
-              frameborder="0"
-              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-              referrerpolicy="strict-origin-when-cross-origin"
-              allowfullscreen
-            ></iframe>
-          </div>
+              <iframe
+                class="w-full h-full"
+                src="https://www.youtube-nocookie.com/embed/LR58HN-cx3A?rel=0&modestbranding=1"
+                title="Messaggio di Simonetta Giordano - Dossier Vendita Sicura"
+                frameborder="0"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                referrerpolicy="strict-origin-when-cross-origin"
+                allowfullscreen
+              ></iframe>
+            </div>
 
             <div class="p-4 sm:p-5 bg-white border-t border-slate-100">
               <div class="flex items-center gap-3">
@@ -150,6 +150,30 @@
               </div>
             </div>
 
+          </div>
+
+          <!-- CONTATTO DIRETTO WHATSAPP -->
+          <div class="bg-emerald-50/90 rounded-2xl p-6 border-2 border-emerald-500/40 shadow-md flex flex-col sm:flex-row items-center justify-between gap-5">
+            <div class="text-center sm:text-left">
+              <div class="inline-flex items-center gap-1.5 text-[11px] font-extrabold uppercase tracking-wider text-emerald-700 mb-1">
+                <span class="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span>
+                Canale Diretto Studio
+              </div>
+              <h3 class="text-base sm:text-lg font-extrabold text-brand-navy">
+                Preferisci concordare l'orario via WhatsApp?
+              </h3>
+              <p class="text-xs text-slate-600 mt-1">
+                Scrivici direttamente: trovi il messaggio gi&agrave; impostato con i dati della tua richiesta.
+              </p>
+            </div>
+
+            <a id="whatsappDirectBtn" href="https://wa.me/393758256461" target="_blank" rel="noopener noreferrer"
+               class="w-full sm:w-auto shrink-0 inline-flex items-center justify-center gap-2.5 bg-[#25D366] hover:bg-[#1ebe5d] text-white font-extrabold text-sm px-6 py-4 rounded-xl shadow-lg shadow-emerald-500/30 transition-all hover:-translate-y-0.5">
+              <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24">
+                <path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/>
+              </svg>
+              Scrivici ora su WhatsApp
+            </a>
           </div>
 
           <!-- I 3 Ambiti Operativi del Protocollo -->
@@ -296,30 +320,6 @@
 
           </div>
 
-          <!-- CONTATTO DIRETTO WHATSAPP -->
-          <div class="bg-emerald-50/90 rounded-2xl p-6 border-2 border-emerald-500/40 shadow-md flex flex-col sm:flex-row items-center justify-between gap-5">
-            <div class="text-center sm:text-left">
-              <div class="inline-flex items-center gap-1.5 text-[11px] font-extrabold uppercase tracking-wider text-emerald-700 mb-1">
-                <span class="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span>
-                Canale Diretto Studio
-              </div>
-              <h3 class="text-base sm:text-lg font-extrabold text-brand-navy">
-                Preferisci concordare l'orario via WhatsApp?
-              </h3>
-              <p class="text-xs text-slate-600 mt-1">
-                Scrivici direttamente: trovi il messaggio gi&agrave; impostato con i dati della tua richiesta.
-              </p>
-            </div>
-
-            <a id="whatsappDirectBtn" href="https://wa.me/393758256461" target="_blank" rel="noopener noreferrer"
-               class="w-full sm:w-auto shrink-0 inline-flex items-center justify-center gap-2.5 bg-[#25D366] hover:bg-[#1ebe5d] text-white font-extrabold text-sm px-6 py-4 rounded-xl shadow-lg shadow-emerald-500/30 transition-all hover:-translate-y-0.5">
-              <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24">
-                <path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/>
-              </svg>
-              Scrivici ora su WhatsApp
-            </a>
-          </div>
-
         </div>
 
       </div>
@@ -386,7 +386,7 @@
     </div>
   </footer>
 
-  <!-- SCRIPT INTERAZIONE: Video e Personalizzazione WhatsApp -->
+  <!-- SCRIPT INTERAZIONE: Personalizzazione Nome e Messaggio WhatsApp -->
   <script>
     window.addEventListener('DOMContentLoaded', () => {
       const nome = sessionStorage.getItem('lead_nome');
@@ -409,35 +409,6 @@
         waBtn.href = `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(testoMessaggio)}`;
       }
     });
-
-    let isPlaying = false;
-    let progressInterval = null;
-
-    function toggleVideoPlayback() {
-      const overlay = document.getElementById('videoPlayingOverlay');
-      const playBtn = document.getElementById('playButtonUI');
-      const progressBar = document.getElementById('videoProgress');
-
-      isPlaying = !isPlaying;
-
-      if (isPlaying) {
-        overlay.classList.remove('hidden');
-        playBtn.classList.add('opacity-0');
-        let width = 0;
-        progressInterval = setInterval(() => {
-          if (width >= 100) {
-            clearInterval(progressInterval);
-          } else {
-            width += 1.5;
-            progressBar.style.width = width + '%';
-          }
-        }, 1000);
-      } else {
-        overlay.classList.add('hidden');
-        playBtn.classList.remove('opacity-0');
-        if (progressInterval) clearInterval(progressInterval);
-      }
-    }
   </script>
 
 </body>
